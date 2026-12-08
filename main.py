@@ -54,3 +54,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# Note: prediction rationale — weekly slide breaks the 5 Dec crash low; entry kept within the 1-180 char gate.
